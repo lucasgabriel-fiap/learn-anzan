@@ -1,4 +1,4 @@
-# Privacy Policy - LEARN ANZAN
+# Privacy Policy - LEARN SOROBAN
 
 Last updated: October 23, 2025
 
@@ -13,3 +13,4 @@ This app does not use any third-party analytics or advertising services.
 
 ## Contact
 For questions: lucasgabrieldevbr@gmail.com
+
